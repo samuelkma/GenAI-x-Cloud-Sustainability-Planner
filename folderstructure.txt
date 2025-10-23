@@ -1,0 +1,9 @@
+genai-sustainability-planner/
+  app.py
+  requirements.txt
+  data/
+    mock_cloud_data.csv
+  utils/
+    simulate.py
+    summarize.py
+  README.md

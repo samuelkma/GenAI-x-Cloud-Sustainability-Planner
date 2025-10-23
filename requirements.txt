@@ -1,0 +1,6 @@
+pandas
+numpy
+plotly
+streamlit
+openai>=1.30.0   # or 'anthropic'/'google-generativeai' if you prefer
+python-dotenv
