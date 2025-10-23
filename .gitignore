@@ -10,7 +10,6 @@ env/
 .venv/
 
 # Data files
-data/*.csv
 
 # Environment variables
 .env
